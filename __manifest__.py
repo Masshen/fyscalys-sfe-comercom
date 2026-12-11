@@ -1,6 +1,6 @@
 {
     "name": "Fyscalys SFE – Retours marchandise (comercom_addons)",
-    "version": "18.0.1.1.0",
+    "version": "18.0.1.1.1",
     "summary": "Complète automatiquement un avoir DGI créé par le flux de retour marchandise de comercom_addons",
     "description": """
 Liaison entre Fyscalys SFE et comercom_addons
@@ -27,7 +27,7 @@ jamais été envoyée), exactement comme un avoir créé par toute autre voie.
 """,
     "category": "Accounting/Localizations/EDI",
     "author": "Fyscalys",
-    "website": "https://fyscalys.org",
+    "website": "https://github.com/Masshen/fyscalys-sfe-comercom",
     "license": "OPL-1",
     "development_status": "Production/Stable",
     "depends": ["fyscalys_sfe", "comercom_addons"],
