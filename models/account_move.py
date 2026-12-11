@@ -20,5 +20,5 @@ class AccountMove(models.Model):
                 )
                 if len(origin) == 1:
                     move.reversed_entry_id = origin
-                    move.fyscalys_reference_type = "RAM"
+                    move.fyscalys_reference_type = "RAN"
         return super()._post(soft=soft)

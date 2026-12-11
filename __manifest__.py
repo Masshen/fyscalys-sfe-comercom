@@ -1,6 +1,6 @@
 {
     "name": "Fyscalys SFE – Retours marchandise (comercom_addons)",
-    "version": "18.0.1.0.0",
+    "version": "18.0.1.1.0",
     "summary": "Complète automatiquement un avoir DGI créé par le flux de retour marchandise de comercom_addons",
     "description": """
 Liaison entre Fyscalys SFE et comercom_addons
@@ -17,8 +17,9 @@ commande de vente liée au retour) et, si elle est normalisée auprès de la DGI
 de renseigner automatiquement :
 
 - la **facture d'origine** (reprise de la commande de vente du retour) ;
-- la **nature DGI « RAM » (avoir suite reprise)**, la seule pertinente pour un
-  retour de marchandise.
+- la **nature DGI « RAN » (annulation)**, choisie par défaut pour un retour de
+  marchandise ; l'utilisateur garde la main pour la changer (les 4 natures
+  restent disponibles) en remettant l'avoir en brouillon.
 
 Si l'origine n'est pas trouvée ou pas normalisée, rien n'est rempli : l'avoir
 reste à compléter à la main (ou hors circuit DGI si la facture d'origine n'a

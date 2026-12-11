@@ -44,14 +44,14 @@ class TestComercomReturns(FyscalysTestCommon):
         })
 
     def test_return_credit_note_auto_completed(self):
-        """Avoir comercom sur une facture normalisée : facture d'origine et nature RAM renseignées
+        """Avoir comercom sur une facture normalisée : facture d'origine et nature RAN renseignées
         automatiquement, et l'avoir se normalise sans qu'un utilisateur n'ait rien à compléter."""
         sale, invoice = self._confirmed_sale_with_normalized_invoice(qty=10, price=1000.0)
         avoir = self._comercom_return_invoice(sale, qty=2, price=1000.0)
         with patch.object(fc, "normalize", fake_normalize()):
             avoir.action_post()
         self.assertEqual(avoir.reversed_entry_id, invoice)
-        self.assertEqual(avoir.fyscalys_reference_type, "RAM")
+        self.assertEqual(avoir.fyscalys_reference_type, "RAN")
         self.assertEqual(avoir.fyscalys_state, "done")
 
     def test_return_credit_note_against_unnormalized_origin_left_untouched(self):
